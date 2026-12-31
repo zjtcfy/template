@@ -124,7 +124,6 @@ jobs:
       # =========【运行采集测速脚本】=========
       - name: 获取源 + 多城市测速处理
         run: |
-          set -x
           export ZUBO_PASSWORD="${ZUBO_PASSWORD}"
           cd $GITHUB_WORKSPACE
           # =====【第一步：备份旧zubo.txt】=====
@@ -194,7 +193,6 @@ jobs:
       # ====================== 打包dist目录，新版鉴权中间件 ======================
       - name: 打包dist并生成CF鉴权中间件
         run: |
-          set -x
           rm -rf dist
           mkdir -p dist
           mkdir -p dist/functions
