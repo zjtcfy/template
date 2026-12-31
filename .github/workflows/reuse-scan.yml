@@ -1,4 +1,4 @@
-name: 公共扫描模板
+name: reuse-scan
 permissions:
   contents: write
 on:
