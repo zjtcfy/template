@@ -1,16 +1,15 @@
 name: 公共扫描模板
+
 permissions:
   contents: write
+
 on:
   workflow_call:
-    inputs:
+    secrets:
       CITY:
         required: true
-        type: string
       OPERATOR:
         required: true
-        type: string
-    secrets:
       ZBRIPT_PY:
         required: true
       ZBRIPT_SH:
@@ -34,9 +33,9 @@ jobs:
     runs-on: ubuntu-latest
     #timeout-minutes: 360
     env:
-      CITY: ${{ inputs.CITY }}
-      OPERATOR: ${{ inputs.OPERATOR }}
-      REGION: ${{ inputs.CITY }}_${{ inputs.OPERATOR }}
+      CITY: ${{ secrets.CITY }}
+      OPERATOR: ${{ secrets.OPERATOR }}
+      REGION: ${{ secrets.CITY }}_${{ secrets.OPERATOR }}
     steps:
       - name: Checkout Repository
         uses: actions/checkout@v3
