@@ -181,6 +181,9 @@ jobs:
           echo "✅ 生成index.html兜底页面"
         env:
           ZUBO_PASSWORD: ${{ secrets.ZUBO_PASSWORD }}
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+          CF_PROJECT_NAME: ${{ secrets.CF_PROJECT_NAME }}
 
       # ====================== 打包dist目录，新版鉴权中间件 ======================
       - name: 打包dist并生成CF鉴权中间件
