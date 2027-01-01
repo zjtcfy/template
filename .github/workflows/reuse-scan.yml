@@ -12,22 +12,14 @@ on:
         type: string
     secrets:
       ZBRIPT_PY:
-        required: true
       ZBRIPT_SH:
-        required: true
       ZUBO_PASSWORD:
-        required: true
       CF_API_TOKEN:
-        required: true
       CF_ACCOUNT_ID:
-        required: true
       CF_PROJECT_NAME:
-        required: true
       # 地区独立IP配置 & 模板配置（每个仓库自己的secret）
       REGION_IP_CONFIG:
-        required: true
       REGION_TPL_CONFIG:
-        required: true
 
 jobs:
   run-script:
